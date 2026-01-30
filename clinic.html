@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clinic Management System</title>
+  <link rel="stylesheet" href="clinic.css">
+</head>
+<body>
+  <h1>Clinic Management System</h1>
+
+  <!-- Patient Form -->
+  <section>
+    <h2>Add Patient</h2>
+    <form id="patientForm">
+      <input type="text" id="pname" placeholder="Name" required>
+      <input type="number" id="page" placeholder="Age" required>
+      <input type="text" id="pphone" placeholder="Phone" required>
+      <button type="submit">Add Patient</button>
+    </form>
+    <ul id="patientList"></ul>
+  </section>
+
+  <!-- Doctor Form -->
+  <section>
+    <h2>Add Doctor</h2>
+    <form id="doctorForm">
+      <input type="text" id="dname" placeholder="Name" required>
+      <input type="text" id="dspecialty" placeholder="Specialty" required>
+      <button type="submit">Add Doctor</button>
+    </form>
+    <ul id="doctorList"></ul>
+  </section>
+
+  <!-- Appointment Form -->
+  <section>
+    <h2>Schedule Appointment</h2>
+    <form id="appointmentForm">
+      <input type="number" id="patientId" placeholder="Patient ID" required>
+      <input type="number" id="doctorId" placeholder="Doctor ID" required>
+      <input type="datetime-local" id="dateTime" required>
+      <button type="submit">Schedule</button>
+    </form>
+    <ul id="appointmentList"></ul>
+  </section>
+
+  <script src="clinic.js"></script>
+</body>
+</html>
